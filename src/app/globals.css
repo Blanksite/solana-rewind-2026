@@ -1,0 +1,47 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  background-color: #09090E;
+  color: #F6F5F2;
+  antialiased: true;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+/* Subtle organic grain + warm aurora glow for consumer Wrapped feel */
+.bg-tempo-canvas {
+  background-color: #09090E;
+  background-image:
+    radial-gradient(ellipse 80% 50% at 50% -15%, rgba(200, 255, 98, 0.13), transparent 70%),
+    radial-gradient(ellipse 60% 45% at 85% 20%, rgba(158, 123, 255, 0.11), transparent 65%),
+    radial-gradient(ellipse 60% 50% at 15% 85%, rgba(62, 232, 181, 0.09), transparent 65%);
+}
+
+.glass-velvet {
+  background: linear-gradient(180deg, rgba(24, 24, 36, 0.84) 0%, rgba(15, 15, 23, 0.92) 100%);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+/* Custom thin scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.02);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.14);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.25);
+}
